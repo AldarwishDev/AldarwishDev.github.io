@@ -1,68 +1,100 @@
 Datenschutzerklärung
-Zuletzt aktualisiert: September 2026
-Entwickler Ahmad Aldarwish setzt sich für den Schutz Ihrer Privatsphäre ein. Diese Datenschutzerklärung erläutert, wie wir Informationen verarbeiten, wenn Sie die Wasl-App auf allen unterstützten Plattformen nutzen (Android-Smartphones und Wear OS-Uhren).
-1. Datenerhebung und Grundsatz „Datenschutz zuerst“
-Wasl basiert auf dem strikten Grundsatz „Datenschutz zuerst“. Wir verkaufen, vermieten oder tauschen Ihre personenbezogenen Daten nicht mit Dritten oder Werbenetzwerken. Daten werden standardmäßig lokal auf Ihrem Gerät gespeichert, mit klaren Wahlmöglichkeiten für die Kontoerstellung, Cloud-Sicherung und Synchronisierung mehrerer Geräte:
+Zuletzt aktualisiert: November 2026
+Wasl wird von Ahmad Aldarwish entwickelt. Diese Erklärung gilt für die Wasl-App auf Android-Smartphones, Wear OS-Uhren und Android Auto.
+1. Unser Grundsatz
+Wir verkaufen, vermieten oder tauschen Ihre personenbezogenen Daten nicht, und Wasl zeigt keine Werbung. Das meiste, was Sie in Wasl tun, bleibt auf Ihrem Gerät. Konto, Cloud-Sicherung, Synchronisierung und die Tasbih-Bestenliste sind optional.
+2. Daten, die die App verwendet
+Standort (optional). Der ungefähre oder genaue Standort wird verwendet, um Gebetszeiten, die Qibla-Richtung und die Entfernung nach Mekka zu berechnen und nahe Moscheen und islamische Orte zu finden. Sie können stattdessen eine Stadt manuell wählen.
 •
-Standortdaten (optional): Der Zugriff auf den ungefähren oder genauen Standort wird ausschließlich angefordert, um genaue Gebetszeiten und die Qibla-Richtung zu berechnen sowie nahegelegene Moscheen und islamische Orte anzuzeigen. Dies ist vollständig optional: Sie können GPS-Zugriff erlauben oder Ihre Stadt/Region manuell auswählen, um GPS vollständig zu vermeiden. Die Standortverarbeitung erfolgt lokal oder über sichere Cloud Functions; Standortdaten werden niemals verkauft oder mit Werbeprofilen verknüpft.
+Standort im Hintergrund (optional, standardmäßig aus). Wenn Sie „Standort im Hintergrund aktualisieren“ (Einstellungen › Standort ändern) einschalten und den Standortzugriff „Immer zulassen“, erfasst Wasl Ihren Standort von Zeit zu Zeit (höchstens alle 15 Minuten, im von Ihnen gewählten Abstand), auch wenn die App geschlossen ist oder nicht verwendet wird, um Gebetszeiten, Qibla und Adhan-Hinweise zu aktualisieren, wenn Sie in eine andere Stadt reisen. Nur die Koordinaten und der Stadtname werden auf Ihrem Gerät gespeichert; dieser Standort wird nicht verkauft, nicht für Werbung weitergegeben und nicht zur Nachverfolgung verwendet. Sie können die Funktion jederzeit im selben Bildschirm oder in den Android-Einstellungen ausschalten.
 •
-Benutzerkonten und Profildaten (optional): Sie können optional ein Wasl-Konto mit E-Mail/Passwort oder Google Sign-In (über Google Credential Manager) erstellen. Bei der Kontoerstellung erheben wir grundlegende Profilmetadaten (E-Mail-Adresse, Anzeigename und optionales Profilbild). Hochgeladene Profilbilder werden sicher in Firebase Storage gespeichert (users/{userId}/profile_avatar.jpg).
+Um den Namen eines Ortes anzuzeigen, können die Koordinaten an den Geocoder des Geräts (Google) oder an OpenStreetMap Nominatim gesendet werden.
 •
-Cloud-Sicherung und Echtzeit-Synchronisierung (optional): Wenn Sie angemeldet sind, sichert Wasl Ihre App-Einstellungen, Tracker-Einträge (Gebetsprotokolle, Koran-Lesefortschritt, Adhkar-Fortschritt) und eigenen Adhkar in unserer sicheren Firebase Firestore-Datenbank (users/{userId}/backups/app_data). Dies ermöglicht die Echtzeit-Synchronisierung zwischen Ihren verbundenen Geräten. Sie können die automatische Cloud-Sicherung und Echtzeit-Synchronisierung jederzeit in den App-Einstellungen aktivieren oder deaktivieren.
+Bei einigen Berechnungsmethoden werden die Gebetszeiten mit den Koordinaten bei der AlAdhan API abgefragt.
 •
-Android-Systemsicherung (optional): Falls aktiviert, nutzt die App auch den standardmäßigen Android Backup Service (Google Drive), um lokale Einstellungen und Datenbanken sicher in Ihrem persönlichen Google Drive-Konto zu sichern.
+Nahe Moscheen werden mit den Koordinaten über unsere Firebase Cloud Functions gesucht.
 •
-Anonymes Aktivitätssignal (optional): Zur Überwachung der Verfügbarkeit des App-Dienstes und des Umfangs der aktiven Nutzung sendet die App beim Öffnen eine zufällig erzeugte eindeutige Kennung (UUID) und einen Zeitstempel der letzten Aktivität an unsere sichere Firestore-Datenbank. Diese Kennung wird lokal erzeugt, im privaten App-Speicher gespeichert und niemals mit Ihrer Identität, Telefonnummer oder Hardware-IDs (wie IMEI) verknüpft. Sie können diese Funktion jederzeit über den Schalter „Anonyme Analysen“ unter Einstellungen > Über deaktivieren.
+Koordinaten werden nie verkauft und nie mit einem Werbeprofil verknüpft.
+Konto und Profil (optional). Sie können sich mit E-Mail und Passwort oder mit Google (Credential Manager) anmelden. Wir speichern Ihre E-Mail-Adresse, Ihren Anzeigenamen und ein optionales Profilbild in Firebase Storage. Im Profil können Sie außerdem einen Namen für die Begrüßung, Bruder/Schwester und tägliche Ziele festlegen. Diese Angaben bleiben auf dem Gerät und werden zusätzlich in Ihrem Konto gespeichert, wenn Sie angemeldet sind.
+Cloud-Sicherung und Synchronisierung (optional, Anmeldung nötig). Ihre Einstellungen, Ibada-Aufzeichnungen (eingetragene Gebete, Fortschritt beim Quran-Lesen, Adhkar- und Tasbih-Zähler) und eigene Adhkar können in Firebase Firestore gesichert und zwischen Ihren Geräten synchronisiert werden. Beides lässt sich in den Einstellungen ausschalten.
+Android-Systemsicherung (optional). Android kann die Einstellungen und die lokale Datenbank der App gemäß den Sicherungseinstellungen Ihres Telefons in Ihrem Google-Konto (Google Drive) sichern.
+Tasbih-Bestenliste (optional, aus, bis Sie beitreten). Wenn Sie der Bestenliste beitreten, sendet die App Folgendes an unseren Bestenlisten-Server (Cloudflare Workers):
 •
-Eigene Adhkar und lokale Tracker-Einträge: Alle eigenen Adhkar, Tasbeeh-Zähler und Andachtsprotokolle werden in der lokalen Datenbank Ihres Telefons (AppDatabase) gespeichert. Wenn Sie angemeldet sind, werden eigene Adhkar in Ihrem privaten Cloud-Speicherdokument gesichert.
+den von Ihnen gewählten Spitznamen (wird auf beleidigende Wörter geprüft);
 •
-Vorschläge für Moscheen und Orte: Über die Funktion „Moschee / Ort vorschlagen“ übermittelte Angaben (Name, Kategorie, Koordinaten, Telefon) werden sicher über Firebase Cloud Functions übertragen, ausschließlich zur Prüfung und Aufnahme in die öffentliche Community-Datenbank.
+Ihre Tasbih-Summen;
 •
-Eingaben im Zakat-Rechner: Im Zakat-Rechner eingegebene finanzielle Werte werden ausschließlich auf Ihrem Gerät gespeichert. Wir erheben, überwachen oder übertragen Ihre finanziellen Eingaben nicht.
+Land und Stadt Ihres gespeicherten Gebetsstandorts, damit Sie nach Stadt, Land oder weltweit vergleichen können.
+Angemeldete Nutzer werden über ihr Firebase-Konto erkannt, alle anderen erhalten eine zufällige ID, die auf dem Gerät bleibt. Sie können die Bestenliste jederzeit verlassen, wodurch Ihr Eintrag gelöscht wird. Andere Nutzer können einen beleidigenden Spitznamen melden.
+Nutzungsdaten und Absturzberichte (optional, standardmäßig an). Damit die App zuverlässig läuft, verwenden wir:
 •
-Zwischenspeicherung heruntergeladener Medien: Heruntergeladene Rezitations-Audiodateien und Koran-Schriftpakete werden für die Offline-Wiedergabe lokal im privaten App-Speicher zwischengespeichert.
-2. Kontolöschung und Recht auf Löschung
-Sie behalten das volle Eigentum an und die Kontrolle über Ihr Konto und Ihre Daten:
+Firebase Analytics: allgemeine App-Nutzung, etwa das Öffnen der App und unserer Mitteilungen, zusammen mit Gerätemodell, Android-Version und ungefährem Land.
 •
-Sie können jederzeit direkt in der App die vollständige Kontolöschung anfordern (Einstellungen > Konto > Konto löschen).
+Firebase Crashlytics: Absturzberichte mit technischen Angaben zum Gerät und zum Fehler.
 •
-Durch die Kontolöschung werden Ihr Profilbild aus Firebase Storage, sämtliche Cloud-Sicherungen und Einstellungen aus Firebase Firestore sowie Ihr Firebase Authentication-Konto sofort und dauerhaft gelöscht.
-3. Sensible Berechtigungen und ihre Verwendung
+Ein anonymes „Zuletzt gesehen“-Signal: wird beim Öffnen der App mit einer zufälligen ID gesendet.
+Diese Daten werden nicht mit Ihrem Namen oder Ihrer E-Mail verknüpft, und die Werbe-ID wird nicht verwendet. Sie können alle drei unter Einstellungen > Über > Anonyme Nutzungsdaten ausschalten.
+Vorschläge und Problemmeldungen. Wenn Sie eine Moschee oder einen Ort vorschlagen, sendet die App Name, Kategorie, Koordinaten und Telefonnummer zur Prüfung. Wenn Sie ein Problem oder falsche Gebetszeiten melden, sendet die App Ihre Nachricht und die zur Prüfung nötigen Angaben, etwa Stadt, Berechnungseinstellungen, App-Version und Gerätemodell. Beides läuft über Firebase Cloud Functions.
+Zakat-Rechner. Eingegebene Beträge bleiben auf dem Gerät und werden nie gesendet.
+Audio, Radio und Bücher. Quran-Rezitationen, Adhkar-Audio, Quran-Radio und die Bücherbibliothek werden von den Servern ihrer Anbieter gestreamt oder heruntergeladen. Dazu gehören mp3quran.net, everyayah.com, qurango.net, islamhouse.com, turath.io und die in der App aufgeführten Quran-Radiosender. Wie jede Website sehen diese Server Ihre IP-Adresse. Heruntergeladene Dateien werden für die Offline-Nutzung im privaten Speicher der App abgelegt.
+3. Löschen Ihrer Daten
+Unter Einstellungen > Konto > Konto löschen. Dadurch werden sofort und endgültig gelöscht:
 •
-Standort (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION): Für lokale Gebetszeiten, den Qibla-Kompass und nahegelegene Moscheen (durch manuelle Stadtauswahl ersetzbar).
+Ihr Profilbild;
 •
-Benachrichtigungen (POST_NOTIFICATIONS, POST_PROMOTED_NOTIFICATIONS): Für Adhan-Audiobenachrichtigungen, Iqamah-Erinnerungen, Gebets-Countdowns und optionale Community-Mitteilungen.
+Ihre Cloud-Sicherungen und Ihr Profil;
 •
-Exakte Alarme (SCHEDULE_EXACT_ALARM, USE_EXACT_ALARM): Erforderlich, um Adhan-Audiowiedergabe und Erinnerungen auch in Energiesparmodi zu den genauen Gebetszeiten auszulösen.
+Ihr Firebase-Konto.
+Um Ihren Bestenlisten-Eintrag zu entfernen, verlassen Sie die Bestenliste im Tasbih-Bildschirm. Beim Deinstallieren der App werden alle lokalen Daten entfernt.
+4. Berechtigungen
 •
-Nutzungszugriff und System-Overlay (PACKAGE_USAGE_STATS, SYSTEM_ALERT_WINDOW): Ausschließlich für den optionalen Fokusmodus / App-Blocker, um ausgewählte ablenkende Anwendungen während der Gebetszeiten zu blockieren.
+Standort: Gebetszeiten, Qibla, nahe Moscheen, während Sie die App verwenden.
 •
-Lokales Netzwerk und Geräte in der Nähe (ACCESS_LOCAL_NETWORK, NEARBY_WIFI_DEVICES): Zum Erkennen von Smart-TVs/Lautsprechern und zum Übertragen von Adhan-Audio/-Video über Ihr lokales WLAN.
+Standort im Hintergrund (optional): nur wenn Sie „Standort im Hintergrund aktualisieren“ einschalten; hält die Gebetszeiten auf Reisen aktuell, auch wenn die App geschlossen ist.
 •
-Vordergrunddienste (FOREGROUND_SERVICE): Für kontinuierliche Koran-Audiowiedergabe, dauerhafte Live-Benachrichtigungen mit Gebets-Countdowns und lokales Cast-Streaming.
-4. Strikter Verzicht auf Werbung und Tracking
-Wasl enthält keinerlei Werbung und führt kein Verhaltenstracking durch. Wir entfernen die Google Advertising ID-Berechtigung (com.google.android.gms.permission.AD_ID) ausdrücklich aus unserem App-Manifest, um sicherzustellen, dass Ihr Gerät nicht zu Werbezwecken verfolgt werden kann. Die lokale Absturzprotokollierung entfernt Protokolle, die älter als 24 Stunden sind, automatisch.
-5. Datenschutz bei Smart Cast und lokalem Webserver
-Um Adhan-Audio/-Video an lokale Smart-TVs oder DLNA-/Chromecast-Lautsprecher zu übertragen, betreibt Wasl ausschließlich während der Cast-Sitzung einen schlanken, temporären lokalen HTTP-Webserver (LocalWebServer) direkt auf Ihrem Gerät. Das gesamte Medienstreaming erfolgt innerhalb Ihres lokalen Heimnetzwerks. Wir erheben oder überwachen weder Ihre Heimnetzwerktopologie noch WLAN-Zugangsdaten oder Details zu verbundenen lokalen Geräten.
-6. Datenschutz bei Zahlungen
-In-App-Beiträge zur Unterstützung der Projektentwicklung werden vollständig über die Google Play Billing API abgewickelt. Wir erheben, verarbeiten oder speichern keine Kreditkartendaten oder finanziellen Zahlungszugangsdaten.
-7. Infrastrukturdienste von Drittanbietern
-Für wesentliche Funktionen integriert Wasl eine minimale, vertrauenswürdige Cloud-Infrastruktur:
+Benachrichtigungen, exakte Wecker, Vollbild-Hinweise: Adhan- und Iqama-Hinweise, Sunnah-Erinnerungen und Gebets-Countdowns, pünktlich auch im Energiesparmodus.
 •
-Firebase Authentication und Google Identity: Für sichere Anmeldung mit E-Mail/Passwort und Google Sign-In.
+Ausnahme von der Akkuoptimierung, Start beim Hochfahren, Wakelock, Vibration: damit Wecker nach einem Neustart oder im Tiefschlaf pünktlich bleiben.
 •
-Firebase Firestore und Storage: Für Cloud-Sicherungen, Echtzeit-Synchronisierung und die Speicherung von Profilbildern.
+Zugriff auf „Nicht stören“ (optional): schaltet das Telefon während des Gebets stumm, wenn Sie den Gebets-Stummmodus einschalten.
 •
-Firebase Cloud Functions: Für die sichere Verarbeitung von Anfragen zu nahegelegenen Moscheen/Orten und Community-Vorschlägen.
+Nutzungszugriff, Liste installierter Apps, Einblendung über anderen Apps (optional): nur für den Fokusmodus / App-Blocker, der die von Ihnen gewählten Apps zu Gebetszeiten sperrt. Die App-Liste verlässt nie das Gerät.
 •
-Firebase Cloud Messaging (FCM): Zur Zustellung allgemeiner Benachrichtigungen und Update-Mitteilungen (in den Einstellungen nach Thema konfigurierbar).
+Lokales Netzwerk, WLAN-Geräte in der Nähe, WLAN-Multicast (optional): Fernseher und Lautsprecher im WLAN finden, um den Adhan zu übertragen.
 •
-Google Play Services: Für Standortfunktionen, Wear OS-Synchronisierung und Play Billing.
+Vordergrunddienste: Wiedergabe von Quran und Radio, der Live-Gebets-Countdown und das Übertragen.
 •
-Android Backup Service (Google Drive): Für die optionale Android-Systemdatensicherung.
-8. Änderungen der Datenschutzerklärung
-Wir können diese Datenschutzerklärung regelmäßig aktualisieren. Die fortgesetzte Nutzung der Wasl-Anwendung gilt als Zustimmung zu den aktualisierten Bedingungen.
-9. Kontakt
+Google Play Billing: optionale Unterstützungszahlungen.
+5. Keine Werbung, kein Werbe-Tracking
+Wasl enthält keine Werbung und keine Werbe-SDKs. Die Berechtigung für die Werbe-ID ist aus der App entfernt. Lokale Diagnoseprotokolle, die älter als 24 Stunden sind, werden automatisch gelöscht.
+6. Übertragen und lokaler Server
+Während Sie den Adhan oder den Quran auf ein Chromecast- oder DLNA-Gerät übertragen, betreibt die App einen kleinen lokalen Webserver auf Ihrem Telefon, der den Ton nur an dieses Gerät in Ihrem Heimnetz liefert. Wir erfassen weder Ihre Netzwerkdaten noch WLAN-Passwörter oder die Geräte in Ihrem Netz.
+7. Zahlungen
+Unterstützungszahlungen werden vollständig über Google Play abgewickelt. Wir sehen oder speichern nie Kartendaten.
+8. Dienste, die wir nutzen
+•
+Firebase Authentication und Google Identity / Credential Manager: Anmeldung.
+•
+Firebase Firestore und Storage: Sicherung, Synchronisierung, Profilbild.
+•
+Firebase Cloud Functions: nahe Moscheen, Vorschläge, Problemmeldungen.
+•
+Firebase Cloud Messaging: Mitteilungen und Update-Hinweise, nach Themen in den Einstellungen wählbar.
+•
+Firebase Analytics und Crashlytics: Nutzungsstatistiken und Absturzberichte, abschaltbar.
+•
+Cloudflare Workers: die optionale Tasbih-Bestenliste.
+•
+Google Play-Dienste: Standort, Maps (Kartenauswahl), Wear OS-Synchronisierung, Play Billing.
+•
+Android Backup Service (Google Drive): optionale Systemsicherung.
+•
+OpenStreetMap Nominatim und die AlAdhan API: Ortsnamen und einige Berechnungsmethoden, wie oben beschrieben.
+9. Kinder
+Wasl ist für alle Altersgruppen geeignet. Wir erfassen wissentlich keine personenbezogenen Daten von Kindern über das oben Beschriebene hinaus. Konto und Bestenliste sind optional.
+10. Änderungen
+Wir können diese Erklärung anpassen, wenn sich die App ändert. Das Datum oben zeigt die aktuelle Fassung.
+11. Kontakt
 Bei Fragen zu dieser Datenschutzerklärung oder unseren Datenpraktiken kontaktieren Sie uns bitte unter:
 E-Mail: contact@ahmadaldarwish.com
 Nutzungsbedingungen

@@ -1,68 +1,100 @@
 Privacy Policy
-Last Updated: September 2026
-Developer Ahmad Aldarwish is committed to protecting your privacy. This Privacy Policy explains how we handle information when you use the Wasl app across all supported platforms (Android smartphones and Wear OS watches).
-1. Data Collection and Privacy-First Principle
-Wasl is built on a strict Privacy-First principle. We do not sell, rent, or trade your personal data with third parties or advertising networks. Data remains stored locally on your device by default, with clear user options for account creation, cloud backup, and multi-device synchronization:
+Last Updated: November 2026
+Wasl is developed by Ahmad Aldarwish. This policy covers the Wasl app on Android phones, Wear OS watches and Android Auto.
+1. Our principle
+We do not sell, rent or trade your personal data, and Wasl shows no ads. Most of what you do in Wasl stays on your device. Accounts, cloud backup, sync and the Tasbeeh leaderboard are optional.
+2. Data the app uses
+Location (optional). Approximate or precise location is used to calculate prayer times, the Qibla direction and the distance to Makkah, and to find nearby mosques and Islamic places. You can choose a city manually instead.
 •
-Location Data (Optional): Location access (Approximate/Precise) is requested solely to calculate accurate prayer times, determine Qibla direction, and display nearby mosques and Islamic places. This is strictly optional: Users can choose to grant GPS access or manually select their city/region to avoid GPS usage entirely. Location processing occurs locally or via secure Cloud Functions and is never sold or linked to advertising profiles.
+Background location (optional, off by default). If you turn on "Update location in background" (Settings › Change Location) and allow location "All the time", Wasl collects your location from time to time (at most every 15 minutes, at the interval you choose), even when the app is closed or not in use, to update prayer times, the Qibla and Adhan alerts when you travel to another city. Only the coordinates and the city name are kept on your device; this location is not sold, not shared for advertising and not used to track you. You can turn it off at any time in the same screen or in the Android settings.
 •
-User Accounts & Profile Data (Optional): You may optionally create a Wasl account using Email/Password or Google Sign-In (via Google Credential Manager). When you create an account, we collect basic profile metadata (email address, display name, and optional profile avatar picture). Profile pictures uploaded by users are stored securely in Firebase Storage (users/{userId}/profile_avatar.jpg).
+To show the name of a place, the coordinates may be sent to the device's geocoder (Google) or to OpenStreetMap Nominatim.
 •
-Cloud Backup & Realtime Sync (Optional): If logged in, Wasl backs up your app settings, tracker records (prayer logs, Quran reading progress, adhkar progress), and custom adhkar to our secure Firebase Firestore database (users/{userId}/backups/app_data). This enables Realtime Synchronization across your connected devices. You can enable or disable Auto Cloud Backup and Realtime Sync at any time in the app settings.
+For some calculation methods, prayer times are requested from the AlAdhan API with the coordinates.
 •
-Android System Backup (Optional): If enabled, the app also utilizes the standard Android Backup Service (Google Drive) to securely back up local settings and databases to your personal Google Drive account.
+Nearby mosques are looked up through our Firebase Cloud Functions with the coordinates.
 •
-Anonymous Activity Heartbeat (Optional): To monitor app service availability and active usage volume, the app sends a randomly generated unique identifier (UUID) and a "last seen" timestamp to our secure Firestore database when opened. This identifier is generated locally, stored in private app storage, and is never linked to your identity, phone number, or hardware IDs (such as IMEI). You can disable this feature at any time via the "Anonymous Analytics" toggle in Settings > About.
+Coordinates are never sold or linked to an advertising profile.
+Account and profile (optional). You can sign in with email and password or with Google (Credential Manager). We store your email address, display name and an optional profile picture in Firebase Storage. In your profile you can also set a name to be greeted by, brother/sister, and daily goals. These stay on the device, and are also saved to your account when you are signed in.
+Cloud backup and sync (optional, needs sign-in). Your settings, worship records (prayers logged, Quran reading progress, adhkar and tasbeeh counts) and custom adhkar can be backed up to Firebase Firestore and synced between your devices. Both can be turned off in Settings.
+Android system backup (optional). Android may back up the app's settings and local database to your Google account (Google Drive), following your phone's backup settings.
+Tasbeeh leaderboard (optional, off until you join). If you join the leaderboard, the app sends the following to our leaderboard server (Cloudflare Workers):
 •
-Custom Adhkar & Local Tracker Records: All custom adhkar, tasbeeh counters, and worship logs are saved in your phone’s local database (AppDatabase). If signed in, custom adhkar are backed up to your private cloud storage document.
+the nickname you choose (checked for offensive words);
 •
-Mosque & Place Suggestions: Submissions made via the "Suggest a Mosque / Place" feature (name, category, coordinates, phone) are transmitted securely via Firebase Cloud Functions solely to review and add to the public community database.
+your tasbeeh totals;
 •
-Zakat Calculator Inputs: Financial values entered into the Zakat Calculator are stored strictly on your device. We do not collect, monitor, or transmit your financial inputs.
+the country and city of your saved prayer location, so you can compare by city, country or worldwide.
+Signed-in users are identified by their Firebase account. Everyone else gets a random ID kept on the device. You can leave the board at any time, which deletes your entry. Other users can report an offensive nickname.
+Usage data and crash reports (optional, on by default). To keep the app reliable we use:
 •
-Downloaded Media Caching: Downloaded reciter audio files and Quran font packages are cached locally in private app storage for offline playback.
-2. Account Deletion & Right to Erase
-You have full ownership and control over your account and data:
+Firebase Analytics: general app usage, such as app opens and opens of our announcements, together with device model, Android version and approximate country.
 •
-You can request full account deletion at any time directly within the app (Settings > Account > Delete Account).
+Firebase Crashlytics: crash reports with technical details of the device and the error.
 •
-Account deletion immediately and permanently deletes your profile avatar from Firebase Storage, erases all cloud backups and settings from Firebase Firestore, and deletes your Firebase Authentication account.
-3. Sensitive Permissions & Usage
+An anonymous "last seen" heartbeat: sent with a random ID when the app opens.
+This data is not linked to your name or email, and the advertising ID is not used. You can turn all three off with Settings > About > Anonymous usage data.
+Suggestions and problem reports. When you suggest a mosque or place, the app sends its name, category, coordinates and phone number for review. When you report a problem or wrong prayer times, the app sends your message and the details needed to check it, such as the city, calculation settings, app version and device model. Both go through Firebase Cloud Functions.
+Zakat calculator. Amounts you enter stay on the device and are never sent.
+Audio, radio and books. Quran recitations, adhkar audio, Quran Radio and the books library are streamed or downloaded from their publishers' servers. These include mp3quran.net, everyayah.com, qurango.net, islamhouse.com, turath.io, and the Quran radio stations listed in the app. Like any website, those servers see your IP address. Downloaded files are kept in the app's private storage for offline use.
+3. Deleting your data
+Go to Settings > Account > Delete account. This immediately and permanently deletes:
 •
-Location (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION): Used for local prayer times, Qibla compass, and nearby mosques (replaceable by manual city selection).
+your profile picture;
 •
-Notifications (POST_NOTIFICATIONS, POST_PROMOTED_NOTIFICATIONS): Delivers Adhan audio alerts, Iqamah alerts, prayer countdowns, and optional community broadcast announcements.
+your cloud backups and profile;
 •
-Exact Alarms (SCHEDULE_EXACT_ALARM, USE_EXACT_ALARM): Required to trigger precise Adhan audio playback and reminders at exact prayer times across battery-saving modes.
+your Firebase account.
+To remove your leaderboard entry, leave the leaderboard in the Tasbeeh screen. Uninstalling the app removes all local data.
+4. Permissions
 •
-Usage Access & System Overlay (PACKAGE_USAGE_STATS, SYSTEM_ALERT_WINDOW): Used exclusively for the optional Focus Mode / App Blocker feature to block selected distracting applications during prayer times.
+Location: prayer times, Qibla, nearby mosques, while you use the app.
 •
-Local Network & Nearby Devices (ACCESS_LOCAL_NETWORK, NEARBY_WIFI_DEVICES): Used to discover smart TVs/speakers and cast Adhan audio/video over your local Wi-Fi network.
+Background location (optional): only if you turn on "Update location in background"; keeps prayer times right when you travel, even when the app is closed.
 •
-Foreground Services (FOREGROUND_SERVICE): Used for continuous audio playback of Quran recitations, persistent live prayer countdown notifications, and local cast streaming.
-4. Absolute No-Ads & No-Tracking Policy
-Wasl contains zero advertisements and does not conduct behavioral tracking. We explicitly remove the Google Advertising ID permission (com.google.android.gms.permission.AD_ID) from our app manifest to guarantee that your device cannot be tracked for advertising purposes. Local crash reporting cleans up logs older than 24 hours automatically.
-5. Smart Cast & Local Web Server Privacy
-To stream Adhan audio/video to local smart TVs or DLNA/Chromecast speakers, Wasl runs a lightweight, temporary local HTTP web server (LocalWebServer) strictly on your device during the cast session. All media streaming occurs directly within your local home network. We do not collect or monitor your home network topology, Wi-Fi credentials, or connected local device details.
-6. Financial Privacy
-In-app contributions to support project development are processed entirely through the Google Play Billing API. We do not collect, process, or store your credit card details or financial payment credentials.
-7. Third-Party Infrastructure Services
-To provide essential functionality, Wasl integrates minimal, trusted cloud infrastructure:
+Notifications, exact alarms, full-screen alerts: Adhan and Iqamah alerts, Sunnah reminders and prayer countdowns, on time even in battery-saving modes.
 •
-Firebase Authentication & Google Identity: For secure Email/Password and Google Sign-In.
+Battery optimisation exemption, start at boot, wake lock, vibration: keep alarms on time after a restart or in deep sleep.
 •
-Firebase Firestore & Storage: For user cloud backups, realtime sync, and profile avatar storage.
+Do Not Disturb access (optional): silence the phone during prayer if you turn on the prayer silent mode.
 •
-Firebase Cloud Functions: To process nearby mosque/place queries and community suggestions securely.
+Usage access, list of installed apps, display over other apps (optional): only for Focus Mode / App Blocker, which blocks the apps you choose during prayer times. The list of apps never leaves the device.
 •
-Firebase Cloud Messaging (FCM): To deliver broadcast notifications and update announcements (configurable by topic in settings).
+Local network, nearby Wi-Fi devices, Wi-Fi multicast (optional): find TVs and speakers on your Wi-Fi to cast the Adhan.
 •
-Google Play Services: For location utilities, Wear OS synchronization, and Play Billing.
+Foreground services: Quran and radio playback, the live prayer countdown and casting.
 •
-Android Backup Service (Google Drive): For optional Android system data backup.
-8. Changes to Privacy Policy
-We may update this Privacy Policy periodically. Continued use of the Wasl application constitutes acceptance of any updated terms.
-9. Contact Us
+Google Play Billing: optional support payments.
+5. No ads, no ad tracking
+Wasl contains no ads and no advertising SDKs. The advertising ID permission is removed from the app. Local diagnostic logs older than 24 hours are deleted automatically.
+6. Casting and the local server
+While you cast the Adhan or Quran to a Chromecast or DLNA device, the app runs a small local web server on your phone that only serves the audio to that device on your home network. We do not collect your network details, Wi-Fi passwords or the devices on your network.
+7. Payments
+Support payments are handled entirely by Google Play. We never see or store card details.
+8. Services we use
+•
+Firebase Authentication and Google Identity / Credential Manager: sign-in.
+•
+Firebase Firestore and Storage: backup, sync, profile picture.
+•
+Firebase Cloud Functions: nearby mosques, suggestions, problem reports.
+•
+Firebase Cloud Messaging: announcements and update notices, which you can choose by topic in Settings.
+•
+Firebase Analytics and Crashlytics: usage statistics and crash reports, which can be turned off.
+•
+Cloudflare Workers: the optional Tasbeeh leaderboard.
+•
+Google Play services: location, Maps (map picker), Wear OS sync, Play Billing.
+•
+Android Backup Service (Google Drive): optional system backup.
+•
+OpenStreetMap Nominatim and the AlAdhan API: place names and some prayer-time methods, as described above.
+9. Children
+Wasl is suitable for all ages. We do not knowingly collect personal data from children beyond what is described above. Accounts and the leaderboard are optional.
+10. Changes
+We may update this policy when the app changes. The date at the top shows the latest version.
+11. Contact
 If you have questions regarding this Privacy Policy or data practices, please contact us at:
 Email: contact@ahmadaldarwish.com
 Terms of Use
