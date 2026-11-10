@@ -6,7 +6,7 @@ We do not sell, rent or trade your personal data, and Wasl shows no ads. Most of
 2. Data the app uses
 Location (optional). Approximate or precise location is used to calculate prayer times, the Qibla direction and the distance to Makkah, and to find nearby mosques and Islamic places. You can choose a city manually instead.
 •
-Background location (optional, off by default). If you turn on "Update location in background" (Settings › Change Location) and allow location "All the time", Wasl collects your location from time to time (at most every 15 minutes, at the interval you choose), even when the app is closed or not in use, to update prayer times, the Qibla and Adhan alerts when you travel to another city. Only the coordinates and the city name are kept on your device; this location is not sold, not shared for advertising and not used to track you. You can turn it off at any time in the same screen or in the Android settings.
+Background location (optional, off by default). If you turn on "Update location in background" (Settings › Change Location) and allow location "All the time", Wasl collects your location from time to time (at most every 15 minutes, at the interval you choose), even when the app is closed or not in use, to update prayer times, the Qibla and Adhan alerts when you travel to another city. The coordinates and the city name are saved on your device (and in your cloud backup, if you turned it on); this location is not sold, not shared for advertising and not used to track you. You can turn it off at any time in the same screen or in the Android settings.
 •
 To show the name of a place, the coordinates may be sent to the device's geocoder (Google) or to a map service.
 •
@@ -18,7 +18,7 @@ Nearby mosques are looked up through our Firebase Cloud Functions with the coord
 •
 Coordinates are never sold or linked to an advertising profile.
 Account and profile (optional). You can sign in with email and password or with Google (Credential Manager). We store your email address, display name and an optional profile picture in Firebase Storage. In your profile you can also set a name to be greeted by, brother/sister, and daily goals. These stay on the device, and are also saved to your account when you are signed in.
-Cloud backup and sync (optional, needs sign-in). Your settings, worship records (prayers logged, Quran reading progress, adhkar and tasbeeh counts) and custom adhkar can be backed up to Firebase Firestore and synced between your devices. Both can be turned off in Settings.
+Cloud backup and sync (optional, needs sign-in). Your settings (including your saved location and city, and the amounts in the Zakat calculator), worship records (prayers logged, Quran reading progress, adhkar and tasbeeh counts) and custom adhkar can be backed up to Firebase Firestore and synced between your devices. Both can be turned off in Settings.
 Android system backup (optional). Android may back up the app's settings and local database to your Google account (Google Drive), following your phone's backup settings.
 Tasbeeh leaderboard «فاستبقوا الخيرات», Race to good deeds (optional, off until you join). If you join the leaderboard, the app sends the following to our leaderboard server:
 •
@@ -38,7 +38,7 @@ An anonymous "last seen" heartbeat: sent with a random ID when the app opens.
 This data is not linked to your name or email, and the advertising ID is not used. You can turn all three off with Settings > About > Anonymous usage data.
 Suggestions and problem reports. When you suggest a mosque or place, the app sends its name, category, coordinates and phone number for review. When you report a problem or wrong prayer times, the app sends your message and the details needed to check it, such as the city, calculation settings, app version and device model. Both go through Firebase Cloud Functions.
 Book suggestions. When you suggest a book for the library, the app sends the title, the author, the PDF file you choose (stored in Firebase Storage) and, if you are signed in, your account ID and email address, so we can review it.
-Zakat calculator. Amounts you enter stay on the device and are never sent.
+Zakat calculator. Amounts you enter are saved on the device. They leave it only as part of your cloud backup, if you turned it on, and are never shared.
 Audio, radio and books. Quran recitations, adhkar audio, Quran Radio and the books library are streamed or downloaded from their publishers' servers. Like any website, those servers see your IP address. Downloaded files are kept in the app's private storage for offline use.
 3. Deleting your data
 Go to Settings > Account > Delete account. This immediately and permanently deletes:
