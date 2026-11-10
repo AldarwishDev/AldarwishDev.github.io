@@ -12,20 +12,22 @@ To show the name of a place, the coordinates may be sent to the device's geocode
 •
 For some calculation methods, prayer times are requested from the AlAdhan API with the coordinates.
 •
+Official Moroccan prayer times are downloaded as monthly tables from the Ministry of Habous (habous.gov.ma); no location is sent.
+•
 Nearby mosques are looked up through our Firebase Cloud Functions with the coordinates.
 •
 Coordinates are never sold or linked to an advertising profile.
 Account and profile (optional). You can sign in with email and password or with Google (Credential Manager). We store your email address, display name and an optional profile picture in Firebase Storage. In your profile you can also set a name to be greeted by, brother/sister, and daily goals. These stay on the device, and are also saved to your account when you are signed in.
 Cloud backup and sync (optional, needs sign-in). Your settings, worship records (prayers logged, Quran reading progress, adhkar and tasbeeh counts) and custom adhkar can be backed up to Firebase Firestore and synced between your devices. Both can be turned off in Settings.
 Android system backup (optional). Android may back up the app's settings and local database to your Google account (Google Drive), following your phone's backup settings.
-Tasbeeh leaderboard (optional, off until you join). If you join the leaderboard, the app sends the following to our leaderboard server (Cloudflare Workers):
+Tasbeeh leaderboard «فاستبقوا الخيرات», Race to good deeds (optional, off until you join). If you join the leaderboard, the app sends the following to our leaderboard server (Cloudflare Workers):
 •
 the nickname you choose (checked for offensive words);
 •
 your tasbeeh totals;
 •
 the country and city of your saved prayer location, so you can compare by city, country or worldwide.
-Signed-in users are identified by their Firebase account. Everyone else gets a random ID kept on the device. You can leave the board at any time, which deletes your entry. Other users can report an offensive nickname.
+Signed-in users are identified by their Firebase account. Everyone else gets a random ID kept on the device. If you join as a guest and later sign in, your guest entry is merged into your account. You can leave the board at any time, which deletes your entry. Other users can report an offensive nickname.
 Usage data and crash reports (optional, on by default). To keep the app reliable we use:
 •
 Firebase Analytics: general app usage, such as app opens and opens of our announcements, together with device model, Android version and approximate country.
@@ -35,8 +37,9 @@ Firebase Crashlytics: crash reports with technical details of the device and the
 An anonymous "last seen" heartbeat: sent with a random ID when the app opens.
 This data is not linked to your name or email, and the advertising ID is not used. You can turn all three off with Settings > About > Anonymous usage data.
 Suggestions and problem reports. When you suggest a mosque or place, the app sends its name, category, coordinates and phone number for review. When you report a problem or wrong prayer times, the app sends your message and the details needed to check it, such as the city, calculation settings, app version and device model. Both go through Firebase Cloud Functions.
+Book suggestions. When you suggest a book for the library, the app sends the title, the author, the PDF file you choose (stored in Firebase Storage) and, if you are signed in, your account ID and email address, so we can review it.
 Zakat calculator. Amounts you enter stay on the device and are never sent.
-Audio, radio and books. Quran recitations, adhkar audio, Quran Radio and the books library are streamed or downloaded from their publishers' servers. These include mp3quran.net, everyayah.com, qurango.net, islamhouse.com, turath.io, and the Quran radio stations listed in the app. Like any website, those servers see your IP address. Downloaded files are kept in the app's private storage for offline use.
+Audio, radio and books. Quran recitations, adhkar audio, Quran Radio and the books library are streamed or downloaded from their publishers' servers. These include mp3quran.net, everyayah.com, qurango.net, hisnmuslim.com, islamhouse.com, turath.io, GitHub (raw.githubusercontent.com, for Wasl's own Adhan and adhkar recordings) and the Quran radio stations listed in the app. Like any website, those servers see your IP address. Downloaded files are kept in the app's private storage for offline use.
 3. Deleting your data
 Go to Settings > Account > Delete account. This immediately and permanently deletes:
 •
@@ -44,8 +47,10 @@ your profile picture;
 •
 your cloud backups and profile;
 •
-your Firebase account.
-To remove your leaderboard entry, leave the leaderboard in the Tasbeeh screen. Uninstalling the app removes all local data.
+your Firebase account;
+•
+your Tasbeeh leaderboard entry.
+Without an account, remove your leaderboard entry by leaving the board in the Tasbeeh screen. To delete a book you suggested, contact us. Uninstalling the app removes all local data.
 4. Permissions
 •
 Location: prayer times, Qibla, nearby mosques, while you use the app.
@@ -75,7 +80,7 @@ Support payments are handled entirely by Google Play. We never see or store card
 •
 Firebase Authentication and Google Identity / Credential Manager: sign-in.
 •
-Firebase Firestore and Storage: backup, sync, profile picture.
+Firebase Firestore and Storage: backup, sync, profile picture, suggested books.
 •
 Firebase Cloud Functions: nearby mosques, suggestions, problem reports.
 •
@@ -90,6 +95,10 @@ Google Play services: location, Maps (map picker), Wear OS sync, Play Billing.
 Android Backup Service (Google Drive): optional system backup.
 •
 OpenStreetMap Nominatim and the AlAdhan API: place names and some prayer-time methods, as described above.
+•
+GitHub: hosting for Wasl's own audio files.
+•
+Ministry of Habous (habous.gov.ma): official Moroccan prayer times.
 9. Children
 Wasl is suitable for all ages. We do not knowingly collect personal data from children beyond what is described above. Accounts and the leaderboard are optional.
 10. Changes

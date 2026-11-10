@@ -12,20 +12,22 @@ Um den Namen eines Ortes anzuzeigen, können die Koordinaten an den Geocoder des
 •
 Bei einigen Berechnungsmethoden werden die Gebetszeiten mit den Koordinaten bei der AlAdhan API abgefragt.
 •
+Die offiziellen marokkanischen Gebetszeiten werden als Monatstabellen vom Ministerium für Habous (habous.gov.ma) geladen; dabei wird kein Standort gesendet.
+•
 Nahe Moscheen werden mit den Koordinaten über unsere Firebase Cloud Functions gesucht.
 •
 Koordinaten werden nie verkauft und nie mit einem Werbeprofil verknüpft.
 Konto und Profil (optional). Sie können sich mit E-Mail und Passwort oder mit Google (Credential Manager) anmelden. Wir speichern Ihre E-Mail-Adresse, Ihren Anzeigenamen und ein optionales Profilbild in Firebase Storage. Im Profil können Sie außerdem einen Namen für die Begrüßung, Bruder/Schwester und tägliche Ziele festlegen. Diese Angaben bleiben auf dem Gerät und werden zusätzlich in Ihrem Konto gespeichert, wenn Sie angemeldet sind.
 Cloud-Sicherung und Synchronisierung (optional, Anmeldung nötig). Ihre Einstellungen, Ibada-Aufzeichnungen (eingetragene Gebete, Fortschritt beim Quran-Lesen, Adhkar- und Tasbih-Zähler) und eigene Adhkar können in Firebase Firestore gesichert und zwischen Ihren Geräten synchronisiert werden. Beides lässt sich in den Einstellungen ausschalten.
 Android-Systemsicherung (optional). Android kann die Einstellungen und die lokale Datenbank der App gemäß den Sicherungseinstellungen Ihres Telefons in Ihrem Google-Konto (Google Drive) sichern.
-Tasbih-Bestenliste (optional, aus, bis Sie beitreten). Wenn Sie der Bestenliste beitreten, sendet die App Folgendes an unseren Bestenlisten-Server (Cloudflare Workers):
+Tasbih-Bestenliste „فاستبقوا الخيرات“, Wettlauf zum Guten (optional, aus, bis Sie beitreten). Wenn Sie der Bestenliste beitreten, sendet die App Folgendes an unseren Bestenlisten-Server (Cloudflare Workers):
 •
 den von Ihnen gewählten Spitznamen (wird auf beleidigende Wörter geprüft);
 •
 Ihre Tasbih-Summen;
 •
 Land und Stadt Ihres gespeicherten Gebetsstandorts, damit Sie nach Stadt, Land oder weltweit vergleichen können.
-Angemeldete Nutzer werden über ihr Firebase-Konto erkannt, alle anderen erhalten eine zufällige ID, die auf dem Gerät bleibt. Sie können die Bestenliste jederzeit verlassen, wodurch Ihr Eintrag gelöscht wird. Andere Nutzer können einen beleidigenden Spitznamen melden.
+Angemeldete Nutzer werden über ihr Firebase-Konto erkannt, alle anderen erhalten eine zufällige ID, die auf dem Gerät bleibt. Wenn Sie als Gast beitreten und sich später anmelden, wird Ihr Gast-Eintrag mit Ihrem Konto zusammengeführt. Sie können die Bestenliste jederzeit verlassen, wodurch Ihr Eintrag gelöscht wird. Andere Nutzer können einen beleidigenden Spitznamen melden.
 Nutzungsdaten und Absturzberichte (optional, standardmäßig an). Damit die App zuverlässig läuft, verwenden wir:
 •
 Firebase Analytics: allgemeine App-Nutzung, etwa das Öffnen der App und unserer Mitteilungen, zusammen mit Gerätemodell, Android-Version und ungefährem Land.
@@ -35,8 +37,9 @@ Firebase Crashlytics: Absturzberichte mit technischen Angaben zum Gerät und zum
 Ein anonymes „Zuletzt gesehen“-Signal: wird beim Öffnen der App mit einer zufälligen ID gesendet.
 Diese Daten werden nicht mit Ihrem Namen oder Ihrer E-Mail verknüpft, und die Werbe-ID wird nicht verwendet. Sie können alle drei unter Einstellungen > Über > Anonyme Nutzungsdaten ausschalten.
 Vorschläge und Problemmeldungen. Wenn Sie eine Moschee oder einen Ort vorschlagen, sendet die App Name, Kategorie, Koordinaten und Telefonnummer zur Prüfung. Wenn Sie ein Problem oder falsche Gebetszeiten melden, sendet die App Ihre Nachricht und die zur Prüfung nötigen Angaben, etwa Stadt, Berechnungseinstellungen, App-Version und Gerätemodell. Beides läuft über Firebase Cloud Functions.
+Buchvorschläge. Wenn Sie ein Buch für die Bibliothek vorschlagen, sendet die App Titel, Autor, die gewählte PDF-Datei (gespeichert in Firebase Storage) und, wenn Sie angemeldet sind, Ihre Konto-ID und E-Mail-Adresse zur Prüfung.
 Zakat-Rechner. Eingegebene Beträge bleiben auf dem Gerät und werden nie gesendet.
-Audio, Radio und Bücher. Quran-Rezitationen, Adhkar-Audio, Quran-Radio und die Bücherbibliothek werden von den Servern ihrer Anbieter gestreamt oder heruntergeladen. Dazu gehören mp3quran.net, everyayah.com, qurango.net, islamhouse.com, turath.io und die in der App aufgeführten Quran-Radiosender. Wie jede Website sehen diese Server Ihre IP-Adresse. Heruntergeladene Dateien werden für die Offline-Nutzung im privaten Speicher der App abgelegt.
+Audio, Radio und Bücher. Quran-Rezitationen, Adhkar-Audio, Quran-Radio und die Bücherbibliothek werden von den Servern ihrer Anbieter gestreamt oder heruntergeladen. Dazu gehören mp3quran.net, everyayah.com, qurango.net, hisnmuslim.com, islamhouse.com, turath.io, GitHub (raw.githubusercontent.com, für Wasls eigene Adhan- und Adhkar-Aufnahmen) und die in der App aufgeführten Quran-Radiosender. Wie jede Website sehen diese Server Ihre IP-Adresse. Heruntergeladene Dateien werden für die Offline-Nutzung im privaten Speicher der App abgelegt.
 3. Löschen Ihrer Daten
 Unter Einstellungen > Konto > Konto löschen. Dadurch werden sofort und endgültig gelöscht:
 •
@@ -44,8 +47,10 @@ Ihr Profilbild;
 •
 Ihre Cloud-Sicherungen und Ihr Profil;
 •
-Ihr Firebase-Konto.
-Um Ihren Bestenlisten-Eintrag zu entfernen, verlassen Sie die Bestenliste im Tasbih-Bildschirm. Beim Deinstallieren der App werden alle lokalen Daten entfernt.
+Ihr Firebase-Konto;
+•
+Ihr Eintrag in der Tasbih-Bestenliste.
+Ohne Konto entfernen Sie Ihren Bestenlisten-Eintrag, indem Sie die Bestenliste im Tasbih-Bildschirm verlassen. Um einen Buchvorschlag zu löschen, schreiben Sie uns. Beim Deinstallieren der App werden alle lokalen Daten entfernt.
 4. Berechtigungen
 •
 Standort: Gebetszeiten, Qibla, nahe Moscheen, während Sie die App verwenden.
@@ -75,7 +80,7 @@ Unterstützungszahlungen werden vollständig über Google Play abgewickelt. Wir 
 •
 Firebase Authentication und Google Identity / Credential Manager: Anmeldung.
 •
-Firebase Firestore und Storage: Sicherung, Synchronisierung, Profilbild.
+Firebase Firestore und Storage: Sicherung, Synchronisierung, Profilbild, Buchvorschläge.
 •
 Firebase Cloud Functions: nahe Moscheen, Vorschläge, Problemmeldungen.
 •
@@ -90,6 +95,10 @@ Google Play-Dienste: Standort, Maps (Kartenauswahl), Wear OS-Synchronisierung, P
 Android Backup Service (Google Drive): optionale Systemsicherung.
 •
 OpenStreetMap Nominatim und die AlAdhan API: Ortsnamen und einige Berechnungsmethoden, wie oben beschrieben.
+•
+GitHub: Hosting von Wasls eigenen Audiodateien.
+•
+Ministerium für Habous (habous.gov.ma): offizielle Gebetszeiten für Marokko.
 9. Kinder
 Wasl ist für alle Altersgruppen geeignet. Wir erfassen wissentlich keine personenbezogenen Daten von Kindern über das oben Beschriebene hinaus. Konto und Bestenliste sind optional.
 10. Änderungen
