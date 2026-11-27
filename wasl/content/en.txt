@@ -34,7 +34,7 @@ Firebase Analytics: general app usage, such as app opens and opens of our announ
 •
 Firebase Crashlytics: crash reports with technical details of the device and the error.
 •
-An anonymous "last seen" heartbeat: sent with a random ID when the app opens.
+An anonymous "last seen" heartbeat: sent with a random ID when the app opens, together with the device make and model, Android and app version, and the city and country you chose for prayer times. It is used only to count devices and see in which countries and cities the app is used.
 This data is not linked to your name or email, and the advertising ID is not used. You can turn all three off with Settings > About > Anonymous usage data.
 Suggestions and problem reports. When you suggest a mosque or place, the app sends its name, category, coordinates and phone number for review. When you report a problem or wrong prayer times, the app sends your message and the details needed to check it, such as the city, calculation settings, app version and device model. Both go through Firebase Cloud Functions.
 Book suggestions. When you suggest a book for the library, the app sends the title, the author, the PDF file you choose (stored in Firebase Storage) and, if you are signed in, your account ID and email address, so we can review it.

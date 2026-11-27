@@ -34,7 +34,7 @@ Firebase Analytics: allgemeine App-Nutzung, etwa das Öffnen der App und unserer
 •
 Firebase Crashlytics: Absturzberichte mit technischen Angaben zum Gerät und zum Fehler.
 •
-Ein anonymes „Zuletzt gesehen“-Signal: wird beim Öffnen der App mit einer zufälligen ID gesendet.
+Ein anonymes „Zuletzt gesehen“-Signal: wird beim Öffnen der App mit einer zufälligen ID gesendet, zusammen mit Hersteller und Modell des Geräts, Android- und App-Version sowie der Stadt und dem Land, die Sie für die Gebetszeiten gewählt haben. Es dient nur dazu, Geräte zu zählen und zu sehen, in welchen Ländern und Städten die App genutzt wird.
 Diese Daten werden nicht mit Ihrem Namen oder Ihrer E-Mail verknüpft, und die Werbe-ID wird nicht verwendet. Sie können alle drei unter Einstellungen > Über > Anonyme Nutzungsdaten ausschalten.
 Vorschläge und Problemmeldungen. Wenn Sie eine Moschee oder einen Ort vorschlagen, sendet die App Name, Kategorie, Koordinaten und Telefonnummer zur Prüfung. Wenn Sie ein Problem oder falsche Gebetszeiten melden, sendet die App Ihre Nachricht und die zur Prüfung nötigen Angaben, etwa Stadt, Berechnungseinstellungen, App-Version und Gerätemodell. Beides läuft über Firebase Cloud Functions.
 Buchvorschläge. Wenn Sie ein Buch für die Bibliothek vorschlagen, sendet die App Titel, Autor, die gewählte PDF-Datei (gespeichert in Firebase Storage) und, wenn Sie angemeldet sind, Ihre Konto-ID und E-Mail-Adresse zur Prüfung.
