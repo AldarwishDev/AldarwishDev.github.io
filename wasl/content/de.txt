@@ -1,105 +1,128 @@
 Datenschutzerklärung
-Zuletzt aktualisiert: November 2026
-Wasl wird von Ahmad Aldarwish entwickelt. Diese Erklärung gilt für die Wasl-App auf Android-Smartphones, Wear OS-Uhren und Android Auto.
+Zuletzt aktualisiert: Dezember 2026
+Wasl wird von Ahmad Aldarwish entwickelt. Diese Erklärung gilt für die App Wasl auf Android-Handys, Wear-OS-Uhren und Android Auto sowie auf iPhone, iPad und Apple Watch.
 1. Unser Grundsatz
-Wir verkaufen, vermieten oder tauschen Ihre personenbezogenen Daten nicht, und Wasl zeigt keine Werbung. Das meiste, was Sie in Wasl tun, bleibt auf Ihrem Gerät. Konto, Cloud-Sicherung, Synchronisierung und die Tasbih-Bestenliste sind optional.
+Wir verkaufen, vermieten oder handeln nicht mit deinen persönlichen Daten, und Wasl zeigt keine Werbung. Das meiste, was du in Wasl tust, bleibt auf deinem Gerät. Konto, Cloud-Sicherung, Synchronisierung, die Tasbih-Bestenliste und der Wasl-Kreis sind freiwillig. Wasl fragt nie nach deinen Kontakten, deiner Kamera oder deinem Mikrofon.
 2. Daten, die die App verwendet
-Standort (optional). Der ungefähre oder genaue Standort wird verwendet, um Gebetszeiten, die Qibla-Richtung und die Entfernung nach Mekka zu berechnen und nahe Moscheen und islamische Orte zu finden. Sie können stattdessen eine Stadt manuell wählen.
+Standort (freiwillig). Der ungefähre oder genaue Standort wird verwendet, um Gebetszeiten, die Qibla-Richtung und die Entfernung nach Mekka zu berechnen und um Moscheen und islamische Orte in der Nähe zu finden. Du kannst stattdessen eine Stadt von Hand wählen.
 •
-Standort im Hintergrund (optional, standardmäßig aus). Wenn Sie „Standort im Hintergrund aktualisieren“ (Einstellungen › Standort ändern) einschalten und den Standortzugriff „Immer zulassen“, erfasst Wasl Ihren Standort von Zeit zu Zeit (höchstens alle 15 Minuten, im von Ihnen gewählten Abstand), auch wenn die App geschlossen ist oder nicht verwendet wird, um Gebetszeiten, Qibla und Adhan-Hinweise zu aktualisieren, wenn Sie in eine andere Stadt reisen. Die Koordinaten und der Stadtname werden auf Ihrem Gerät gespeichert (und in Ihrer Cloud-Sicherung, wenn Sie sie eingeschaltet haben); dieser Standort wird nicht verkauft, nicht für Werbung weitergegeben und nicht zur Nachverfolgung verwendet. Sie können die Funktion jederzeit im selben Bildschirm oder in den Android-Einstellungen ausschalten.
+Standort im Hintergrund (nur Android, freiwillig, standardmäßig aus). Wenn du „Standort im Hintergrund aktualisieren“ einschaltest (Einstellungen › Standort ändern) und den Standort „Immer“ erlaubst, erfasst Wasl deinen Standort von Zeit zu Zeit (höchstens alle 15 Minuten, im Abstand, den du wählst), auch wenn die App geschlossen ist oder nicht verwendet wird, um Gebetszeiten, Qibla und Adhan-Hinweise zu aktualisieren, wenn du in eine andere Stadt reist. Die Koordinaten und der Name der Stadt werden auf deinem Gerät gespeichert (und in deiner Cloud-Sicherung, falls du sie eingeschaltet hast). Dieser Standort wird nicht verkauft, nicht für Werbung weitergegeben und nicht verwendet, um dich zu verfolgen. Du kannst das jederzeit auf derselben Seite oder in den Android-Einstellungen ausschalten.
 •
-Um den Namen eines Ortes anzuzeigen, können die Koordinaten an den Geocoder des Geräts (Google) oder an einen Kartendienst gesendet werden.
+Um den Namen eines Ortes anzuzeigen, können die Koordinaten an den Geocoder des Geräts (Google auf Android, Apple auf iPhone und iPad) oder an einen Kartendienst gesendet werden.
 •
-Bei einigen Berechnungsmethoden werden die Gebetszeiten mit den Koordinaten bei einem Online-Gebetszeitendienst abgefragt.
+Bei manchen Berechnungsmethoden werden die Gebetszeiten mit den Koordinaten bei einem Online-Dienst für Gebetszeiten abgefragt.
 •
-Einige offizielle Gebetszeitentabellen werden von ihren Herausgebern geladen; dabei wird kein Standort gesendet.
+Manche offiziellen Gebetszeiten-Tabellen werden von ihren Herausgebern heruntergeladen; dabei wird kein Standort gesendet.
 •
-Nahe Moscheen werden mit den Koordinaten über unsere Firebase Cloud Functions gesucht.
+Moscheen in der Nähe werden mit den Koordinaten über unsere Firebase Cloud Functions gesucht.
+•
+Wetter. Für das Wetter und die Vorhersage werden die Koordinaten, auf etwa einen Kilometer gerundet, an einen Wetterdienst gesendet. Dabei wird kein Konto und keine Gerätekennung mitgesendet.
+•
+Auf iPhone, iPad und auf Uhren wird der Standort nur verwendet, während du die App benutzt.
 •
 Koordinaten werden nie verkauft und nie mit einem Werbeprofil verknüpft.
-Konto und Profil (optional). Sie können sich mit E-Mail und Passwort oder mit Google (Credential Manager) anmelden. Wir speichern Ihre E-Mail-Adresse, Ihren Anzeigenamen und ein optionales Profilbild in Firebase Storage. Im Profil können Sie außerdem einen Namen für die Begrüßung, Bruder/Schwester und tägliche Ziele festlegen. Diese Angaben bleiben auf dem Gerät und werden zusätzlich in Ihrem Konto gespeichert, wenn Sie angemeldet sind.
-Cloud-Sicherung und Synchronisierung (optional, Anmeldung nötig). Ihre Einstellungen (einschließlich Ihres gespeicherten Standorts und der Stadt sowie der Beträge im Zakat-Rechner), Ibada-Aufzeichnungen (eingetragene Gebete, Fortschritt beim Quran-Lesen, Adhkar- und Tasbih-Zähler) und eigene Adhkar können in Firebase Firestore gesichert und zwischen Ihren Geräten synchronisiert werden. Beides lässt sich in den Einstellungen ausschalten.
-Android-Systemsicherung (optional). Android kann die Einstellungen und die lokale Datenbank der App gemäß den Sicherungseinstellungen Ihres Telefons in Ihrem Google-Konto (Google Drive) sichern.
-Tasbih-Bestenliste „فاستبقوا الخيرات“, Wettlauf zum Guten (optional, aus, bis Sie beitreten). Wenn Sie der Bestenliste beitreten, sendet die App Folgendes an unseren Bestenlisten-Server:
+Konto und Profil (freiwillig). Du kannst dich mit E-Mail und Passwort, mit Google (Credential Manager) oder mit Apple anmelden. Bei Apple kannst du deine E-Mail-Adresse verbergen; wir bekommen dann nur die Weiterleitungsadresse, die Apple für dich anlegt. Wir speichern deine E-Mail-Adresse, deinen Anzeigenamen und ein freiwilliges Profilbild in Firebase Storage. In deinem Profil kannst du außerdem einen Namen für die Begrüßung, Bruder/Schwester und Tagesziele festlegen. Diese bleiben auf dem Gerät und werden auch in deinem Konto gespeichert, wenn du angemeldet bist.
+Cloud-Sicherung und Synchronisierung (freiwillig, Anmeldung nötig). Deine Einstellungen (auch dein gespeicherter Standort und deine Stadt sowie die Beträge im Zakat-Rechner), deine Aufzeichnungen (eingetragene Gebete, Lesefortschritt im Koran, Adhkar- und Tasbih-Zähler) und eigene Adhkar können in Firebase Firestore gesichert und zwischen deinen Geräten synchronisiert werden. Beides lässt sich in den Einstellungen ausschalten.
+Gerätesicherung (freiwillig). Android kann die Einstellungen und die lokale Datenbank der App in deinem Google-Konto (Google Drive) sichern, je nach den Sicherungseinstellungen deines Handys. Auf iPhone und iPad können die Daten der App Teil deiner iCloud- oder Computersicherung sein.
+Tasbih-Bestenliste «فاستبقوا الخيرات», Wetteifert um das Gute (freiwillig, aus, bis du beitrittst). Wenn du der Bestenliste beitrittst, sendet die App an unseren Bestenlisten-Server:
 •
-den von Ihnen gewählten Spitznamen (wird auf beleidigende Wörter geprüft);
+den Spitznamen, den du wählst (er wird auf beleidigende Wörter geprüft);
 •
-Ihre Tasbih-Summen;
+deine Tasbih-Summen;
 •
-Land und Stadt Ihres gespeicherten Gebetsstandorts, damit Sie nach Stadt, Land oder weltweit vergleichen können.
-Angemeldete Nutzer werden über ihr Firebase-Konto erkannt, alle anderen erhalten eine zufällige ID, die auf dem Gerät bleibt. Wenn Sie als Gast beitreten und sich später anmelden, wird Ihr Gast-Eintrag mit Ihrem Konto zusammengeführt. Sie können die Bestenliste jederzeit verlassen, wodurch Ihr Eintrag gelöscht wird. Andere Nutzer können einen beleidigenden Spitznamen melden.
-Nutzungsdaten und Absturzberichte (optional, standardmäßig an). Damit die App zuverlässig läuft, verwenden wir:
+Land und Stadt deines gespeicherten Gebetsstandorts, damit du nach Stadt, Land oder weltweit vergleichen kannst.
+Angemeldete Nutzer werden über ihr Firebase-Konto erkannt. Alle anderen bekommen eine zufällige Kennung, die auf dem Gerät bleibt. Wenn du als Gast beitrittst und dich später anmeldest, wird dein Gast-Eintrag mit deinem Konto zusammengeführt. Du kannst die Liste jederzeit verlassen; dabei wird dein Eintrag gelöscht. Andere Nutzer können einen beleidigenden Spitznamen melden.
+Wasl-Kreis «حلقة وصل» (freiwillig, Anmeldung nötig). In einem Kreis verfolgst du gottesdienstliche Handlungen gemeinsam mit Familie und Freunden. Wenn du einen Kreis erstellst oder einem beitrittst, sendet die App an unseren Kreis-Server:
 •
-Firebase Analytics: allgemeine App-Nutzung, etwa das Öffnen der App und unserer Mitteilungen, zusammen mit Gerätemodell, Android-Version und ungefährem Land.
+den Spitznamen und den Avatar, die du wählst (eine Zeichnung aus der App, kein Foto);
+•
+für jeden Tag, welche der Handlungen, die dein Kreis verfolgt, du erledigt hast (zum Beispiel die fünf Gebete, Adhkar am Morgen und am Abend, Koran, Fasten), deine Tasbih- und Dhikr-Zähler, die Seiten, die du in einer gemeinsamen Khatma gelesen hast, und die Bittgebete, die du in einem Dua-Kreis gelesen hast;
+•
+für einen Kreis, den du erstellst: seinen Namen, seine Beschreibung, seine eigenen Adhkar und, in einem Dua-Kreis, die Namen der Verstorbenen, die du einträgst;
+•
+das Benachrichtigungs-Token deines Geräts, damit dich Erinnerungen aus deinen Kreisen erreichen.
+Die Mitglieder eines Kreises sehen voneinander den Spitznamen, den Avatar und was jeder erledigt hat. Ein öffentlicher Kreis kann von anderen Nutzern über seinen Namen gefunden werden, ein privater nur mit seinem Einladungslink oder -code. Namen und Texte werden auf beleidigende Wörter geprüft, und Mitglieder können einen Kreis oder ein Mitglied melden. Du kannst einen Kreis jederzeit verlassen. „Alle Kreise verlassen“ löscht deinen Spitznamen und alles, was du geteilt hast.
+Nutzungsdaten und Absturzberichte (freiwillig, standardmäßig an). Damit die App zuverlässig bleibt, verwenden wir:
+•
+Firebase Analytics: allgemeine Nutzung der App, etwa das Öffnen der App und unserer Ankündigungen, zusammen mit Gerätemodell, Android-Version und ungefährem Land.
 •
 Firebase Crashlytics: Absturzberichte mit technischen Angaben zum Gerät und zum Fehler.
 •
-Ein anonymes „Zuletzt gesehen“-Signal: wird beim Öffnen der App mit einer zufälligen ID gesendet, zusammen mit Hersteller und Modell des Geräts, Android- und App-Version sowie der Stadt und dem Land, die Sie für die Gebetszeiten gewählt haben. Es dient nur dazu, Geräte zu zählen und zu sehen, in welchen Ländern und Städten die App genutzt wird.
-Diese Daten werden nicht mit Ihrem Namen oder Ihrer E-Mail verknüpft, und die Werbe-ID wird nicht verwendet. Sie können alle drei unter Einstellungen > Über > Anonyme Nutzungsdaten ausschalten.
-Vorschläge und Problemmeldungen. Wenn Sie eine Moschee oder einen Ort vorschlagen, sendet die App Name, Kategorie, Koordinaten und Telefonnummer zur Prüfung. Wenn Sie ein Problem oder falsche Gebetszeiten melden, sendet die App Ihre Nachricht und die zur Prüfung nötigen Angaben, etwa Stadt, Berechnungseinstellungen, App-Version und Gerätemodell. Beides läuft über Firebase Cloud Functions.
-Buchvorschläge. Wenn Sie ein Buch für die Bibliothek vorschlagen, sendet die App Titel, Autor, die gewählte PDF-Datei (gespeichert in Firebase Storage) und, wenn Sie angemeldet sind, Ihre Konto-ID und E-Mail-Adresse zur Prüfung.
-Zakat-Rechner. Eingegebene Beträge werden auf dem Gerät gespeichert. Sie verlassen es nur als Teil Ihrer Cloud-Sicherung, wenn Sie diese eingeschaltet haben, und werden nie weitergegeben.
-Audio, Radio und Bücher. Quran-Rezitationen, Adhkar-Audio, Quran-Radio und die Bücherbibliothek werden von den Servern ihrer Anbieter gestreamt oder heruntergeladen. Wie jede Website sehen diese Server Ihre IP-Adresse. Heruntergeladene Dateien werden für die Offline-Nutzung im privaten Speicher der App abgelegt.
-3. Löschen Ihrer Daten
-Unter Einstellungen > Konto > Konto löschen. Dadurch werden sofort und endgültig gelöscht:
+Ein anonymes „Zuletzt gesehen“-Signal: Es wird mit einer zufälligen Kennung gesendet, wenn die App geöffnet wird, zusammen mit Hersteller und Modell des Geräts, Android- und App-Version sowie der Stadt und dem Land, die du für die Gebetszeiten gewählt hast. Es dient nur dazu, Geräte zu zählen und zu sehen, in welchen Ländern und Städten die App genutzt wird.
+Diese Daten werden nicht mit deinem Namen oder deiner E-Mail-Adresse verknüpft, und die Werbe-ID wird nicht verwendet. Du kannst alle drei unter Einstellungen > Über die App > Anonyme Nutzungsdaten ausschalten.
+Auf iPhone und iPad werden Firebase Analytics und Crashlytics nicht verwendet. Gesendet wird nur das anonyme „Zuletzt gesehen“-Signal, höchstens alle sechs Stunden beim Öffnen der App: eine zufällige Kennung, das Gerätemodell, die iOS- und App-Version sowie die Stadt und das Land, die du für die Gebetszeiten gewählt hast. Es wird nicht mit deinem Konto verknüpft. Derselbe Schalter schaltet es aus.
+Vorschläge und Problemmeldungen. Wenn du eine Moschee oder einen Ort vorschlägst, sendet die App Namen, Kategorie, Koordinaten und Telefonnummer zur Prüfung. Wenn du ein Problem oder falsche Gebetszeiten meldest, sendet die App deine Nachricht und die Angaben, die zur Prüfung nötig sind, etwa Stadt, Berechnungseinstellungen, App-Version und Gerätemodell. Beides läuft über Firebase Cloud Functions. Du kannst unsere Antwort in der App lesen und darauf antworten. Dafür werden das Benachrichtigungs-Token deines Geräts und deine Sprache mit der Meldung gespeichert, und deine Konto-ID, wenn du angemeldet bist.
+Buchvorschläge. Wenn du ein Buch für die Bibliothek vorschlägst, sendet die App den Titel, den Autor, die PDF-Datei, die du auswählst (gespeichert in Firebase Storage), und, wenn du angemeldet bist, deine Konto-ID und E-Mail-Adresse, damit wir es prüfen können.
+Zakat-Rechner. Beträge, die du eingibst, werden auf dem Gerät gespeichert. Sie verlassen es nur als Teil deiner Cloud-Sicherung, falls du sie eingeschaltet hast, und werden nie weitergegeben.
+Bilder, Videos und Schriften, die du hinzufügst. Ein Bild oder Video, das du als Hintergrund wählst (Koran-Videos, Widgets), und Schriften, die du importierst, werden nur aus dem gelesen, was du auswählst, und bleiben auf deinem Gerät. Videos und Bilder, die du erstellst, werden nur gespeichert oder geteilt, wenn du das wählst.
+Audio, Radio und Bücher. Koran-Rezitationen, Adhkar-Audio, Koran-Radio und die Bibliothek werden von den Servern ihrer Herausgeber gestreamt oder heruntergeladen. Wie jede Website sehen diese Server deine IP-Adresse. Heruntergeladene Dateien bleiben im privaten Speicher der App, damit du sie ohne Internet nutzen kannst.
+3. Deine Daten löschen
+Gehe zu Einstellungen > Konto > Konto löschen. Das löscht sofort und endgültig:
 •
-Ihr Profilbild;
+dein Profilbild;
 •
-Ihre Cloud-Sicherungen und Ihr Profil;
+deine Cloud-Sicherungen und dein Profil;
 •
-Ihr Firebase-Konto;
+dein Firebase-Konto;
 •
-Ihr Eintrag in der Tasbih-Bestenliste.
-Ohne Konto entfernen Sie Ihren Bestenlisten-Eintrag, indem Sie die Bestenliste im Tasbih-Bildschirm verlassen. Um einen Buchvorschlag zu löschen, schreiben Sie uns. Beim Deinstallieren der App werden alle lokalen Daten entfernt.
+deinen Eintrag in der Tasbih-Bestenliste;
+•
+deinen Anteil am Wasl-Kreis: Du verlässt alle Kreise, und dein Spitzname und alles, was du geteilt hast, werden gelöscht.
+Ohne Konto entfernst du deinen Eintrag in der Bestenliste, indem du die Liste auf der Tasbih-Seite verlässt. Um ein Buch, das du vorgeschlagen hast, oder eine Meldung, die du gesendet hast, löschen zu lassen, schreib uns. Wenn du die App deinstallierst, werden alle lokalen Daten entfernt.
 4. Berechtigungen
 •
-Standort: Gebetszeiten, Qibla, nahe Moscheen, während Sie die App verwenden.
+Standort: Gebetszeiten, Qibla, Moscheen in der Nähe, während du die App benutzt.
 •
-Standort im Hintergrund (optional): nur wenn Sie „Standort im Hintergrund aktualisieren“ einschalten; hält die Gebetszeiten auf Reisen aktuell, auch wenn die App geschlossen ist.
+Standort im Hintergrund (freiwillig): nur, wenn du „Standort im Hintergrund aktualisieren“ einschaltest; hält die Gebetszeiten auf Reisen richtig, auch wenn die App geschlossen ist.
 •
-Benachrichtigungen, exakte Wecker, Vollbild-Hinweise: Adhan- und Iqama-Hinweise, Sunnah-Erinnerungen und Gebets-Countdowns, pünktlich auch im Energiesparmodus.
+Benachrichtigungen, genaue Alarme, Vollbild-Hinweise: Adhan- und Iqama-Hinweise, Sunna-Erinnerungen und Gebets-Countdowns, pünktlich auch im Energiesparmodus.
 •
-Ausnahme von der Akkuoptimierung, Start beim Hochfahren, Wakelock, Vibration: damit Wecker nach einem Neustart oder im Tiefschlaf pünktlich bleiben.
+Ausnahme von der Akkuoptimierung, Start beim Hochfahren, Wake Lock, Vibration: halten die Alarme nach einem Neustart oder im Tiefschlaf pünktlich.
 •
-Zugriff auf „Nicht stören“ (optional): schaltet das Telefon während des Gebets stumm, wenn Sie den Gebets-Stummmodus einschalten.
+Zugriff auf „Nicht stören“ (freiwillig): das Handy während des Gebets stummschalten, wenn du den stillen Gebetsmodus einschaltest.
 •
-Nutzungszugriff, Liste installierter Apps, Einblendung über anderen Apps (optional): nur für den Fokusmodus / App-Blocker, der die von Ihnen gewählten Apps zu Gebetszeiten sperrt. Die App-Liste verlässt nie das Gerät.
+Nutzungszugriff, Liste der installierten Apps, Anzeige über anderen Apps (freiwillig): nur für den Fokusmodus / App-Blocker, der die Apps, die du wählst, während der Gebetszeiten sperrt. Die Liste der Apps verlässt das Gerät nie.
 •
-Lokales Netzwerk, WLAN-Geräte in der Nähe, WLAN-Multicast (optional): Fernseher und Lautsprecher im WLAN finden, um den Adhan zu übertragen.
+Lokales Netzwerk, WLAN-Geräte in der Nähe, WLAN-Multicast (freiwillig): Fernseher und Lautsprecher in deinem WLAN finden, um den Adhan zu übertragen.
 •
-Vordergrunddienste: Wiedergabe von Quran und Radio, der Live-Gebets-Countdown und das Übertragen.
+Vordergrunddienste: Wiedergabe von Koran und Radio, der Live-Countdown zum Gebet und die Übertragung.
 •
-Google Play Billing: optionale Unterstützungszahlungen.
+Google Play Billing: freiwillige Unterstützungszahlungen.
+•
+Auf iPhone und iPad: Standort, während du die App benutzt; Benachrichtigungen, auch zeitkritische Hinweise und Wecker für den Adhan; und das Hinzufügen zu deinen Fotos, wenn du ein Bild oder Video speicherst, das du erstellt hast. In-App-Käufe werden für freiwillige Unterstützungszahlungen verwendet.
 5. Keine Werbung, kein Werbe-Tracking
 Wasl enthält keine Werbung und keine Werbe-SDKs. Die Berechtigung für die Werbe-ID ist aus der App entfernt. Lokale Diagnoseprotokolle, die älter als 24 Stunden sind, werden automatisch gelöscht.
-6. Übertragen und lokaler Server
-Während Sie den Adhan oder den Quran auf ein Chromecast- oder DLNA-Gerät übertragen, betreibt die App einen kleinen lokalen Webserver auf Ihrem Telefon, der den Ton nur an dieses Gerät in Ihrem Heimnetz liefert. Wir erfassen weder Ihre Netzwerkdaten noch WLAN-Passwörter oder die Geräte in Ihrem Netz.
+6. Übertragung und der lokale Server
+Während du den Adhan oder den Koran auf ein Chromecast- oder DLNA-Gerät überträgst, betreibt die App einen kleinen lokalen Webserver auf deinem Handy, der nur diesem Gerät in deinem Heimnetz den Ton liefert. Wir erfassen keine Angaben zu deinem Netzwerk, keine WLAN-Passwörter und keine Geräte in deinem Netzwerk.
 7. Zahlungen
-Unterstützungszahlungen werden vollständig über Google Play abgewickelt. Wir sehen oder speichern nie Kartendaten.
+Unterstützungszahlungen werden vollständig von Google Play abgewickelt, auf iPhone und iPad von Apple. Wir sehen und speichern nie Kartendaten.
 8. Dienste, die wir nutzen
 •
-Firebase Authentication und Google Identity / Credential Manager: Anmeldung.
+Firebase Authentication, Google Identity / Credential Manager und „Mit Apple anmelden“: Anmeldung.
 •
-Firebase Firestore und Storage: Sicherung, Synchronisierung, Profilbild, Buchvorschläge.
+Firebase Firestore und Storage: Sicherung, Synchronisierung, Profilbild, vorgeschlagene Bücher.
 •
-Firebase Cloud Functions: nahe Moscheen, Vorschläge, Problemmeldungen.
+Firebase Cloud Functions: Moscheen in der Nähe, Vorschläge, Problemmeldungen und unsere Antworten darauf.
 •
-Firebase Cloud Messaging: Mitteilungen und Update-Hinweise, nach Themen in den Einstellungen wählbar.
+Firebase Cloud Messaging (auf dem iPhone über Apples Push-Dienst): Ankündigungen und Update-Hinweise, die du in den Einstellungen nach Thema wählen kannst, Erinnerungen aus deinen Kreisen und Antworten auf deine Meldungen.
 •
-Firebase Analytics und Crashlytics: Nutzungsstatistiken und Absturzberichte, abschaltbar.
+Unser Server für Bestenliste und Kreise: die Tasbih-Bestenliste und der Wasl-Kreis.
 •
-Google Play-Dienste: Standort, Maps (Kartenauswahl), Wear OS-Synchronisierung, Play Billing.
+Firebase Analytics und Crashlytics: Nutzungsstatistik und Absturzberichte, die sich ausschalten lassen.
 •
-Android Backup Service (Google Drive): optionale Systemsicherung.
+Google Play-Dienste: Standort, Maps (Kartenauswahl), Wear-OS-Synchronisierung, Play Billing.
 •
-Inhalts-, Karten- und Gebetszeitenanbieter: Audio, Bücher, Ortsnamen und einige Berechnungsmethoden, wie oben beschrieben.
+Apple: In-App-Käufe, Synchronisierung mit der Apple Watch.
+•
+Android Backup Service (Google Drive): freiwillige Systemsicherung.
+•
+Anbieter von Inhalten, Karten, Wetter und Gebetszeiten: Audio, Bücher, Ortsnamen, das Wetter und manche Gebetszeiten-Methoden, wie oben beschrieben.
 9. Kinder
-Wasl ist für alle Altersgruppen geeignet. Wir erfassen wissentlich keine personenbezogenen Daten von Kindern über das oben Beschriebene hinaus. Konto und Bestenliste sind optional.
+Wasl ist für jedes Alter geeignet. Wir erfassen wissentlich keine persönlichen Daten von Kindern über das oben Beschriebene hinaus. Konto, Bestenliste und Kreise sind freiwillig.
 10. Änderungen
-Wir können diese Erklärung anpassen, wenn sich die App ändert. Das Datum oben zeigt die aktuelle Fassung.
+Wir können diese Erklärung anpassen, wenn sich die App ändert. Das Datum oben zeigt die neueste Fassung.
 11. Kontakt
-Bei Fragen zu dieser Datenschutzerklärung oder unseren Datenpraktiken kontaktieren Sie uns bitte unter:
-E-Mail: contact@ahmadaldarwish.com
+Fragen zum Datenschutz: Schreib uns an die Kontakt-E-Mail unten.
 Nutzungsbedingungen
 Zuletzt aktualisiert: September 2026
 Durch das Herunterladen, Installieren oder Nutzen der Wasl-Anwendung gelten diese Bedingungen automatisch für Sie. Bitte lesen Sie sie sorgfältig, bevor Sie die App verwenden.

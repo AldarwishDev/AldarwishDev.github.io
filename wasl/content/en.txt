@@ -1,14 +1,14 @@
 Privacy Policy
-Last Updated: November 2026
-Wasl is developed by Ahmad Aldarwish. This policy covers the Wasl app on Android phones, Wear OS watches and Android Auto.
+Last Updated: December 2026
+Wasl is developed by Ahmad Aldarwish. This policy covers the Wasl app on Android phones, Wear OS watches and Android Auto, and on iPhone, iPad and Apple Watch.
 1. Our principle
-We do not sell, rent or trade your personal data, and Wasl shows no ads. Most of what you do in Wasl stays on your device. Accounts, cloud backup, sync and the Tasbeeh leaderboard are optional.
+We do not sell, rent or trade your personal data, and Wasl shows no ads. Most of what you do in Wasl stays on your device. Accounts, cloud backup, sync, the Tasbeeh leaderboard and Wasl Circles are optional. Wasl never asks for your contacts, camera or microphone.
 2. Data the app uses
 Location (optional). Approximate or precise location is used to calculate prayer times, the Qibla direction and the distance to Makkah, and to find nearby mosques and Islamic places. You can choose a city manually instead.
 •
-Background location (optional, off by default). If you turn on "Update location in background" (Settings › Change Location) and allow location "All the time", Wasl collects your location from time to time (at most every 15 minutes, at the interval you choose), even when the app is closed or not in use, to update prayer times, the Qibla and Adhan alerts when you travel to another city. The coordinates and the city name are saved on your device (and in your cloud backup, if you turned it on); this location is not sold, not shared for advertising and not used to track you. You can turn it off at any time in the same screen or in the Android settings.
+Background location (Android only, optional, off by default). If you turn on "Update location in background" (Settings › Change Location) and allow location "All the time", Wasl collects your location from time to time (at most every 15 minutes, at the interval you choose), even when the app is closed or not in use, to update prayer times, the Qibla and Adhan alerts when you travel to another city. The coordinates and the city name are saved on your device (and in your cloud backup, if you turned it on); this location is not sold, not shared for advertising and not used to track you. You can turn it off at any time in the same screen or in the Android settings.
 •
-To show the name of a place, the coordinates may be sent to the device's geocoder (Google) or to a map service.
+To show the name of a place, the coordinates may be sent to the device's geocoder (Google on Android, Apple on iPhone and iPad) or to a map service.
 •
 For some calculation methods, prayer times are requested from an online prayer-times service with the coordinates.
 •
@@ -16,10 +16,14 @@ Some official prayer-time tables are downloaded from their publishers; no locati
 •
 Nearby mosques are looked up through our Firebase Cloud Functions with the coordinates.
 •
+Weather. To show the weather and the forecast, the coordinates, rounded to about one kilometre, are sent to a weather service. No account and no device ID is sent with them.
+•
+On iPhone, iPad and on watches, location is used only while you use the app.
+•
 Coordinates are never sold or linked to an advertising profile.
-Account and profile (optional). You can sign in with email and password or with Google (Credential Manager). We store your email address, display name and an optional profile picture in Firebase Storage. In your profile you can also set a name to be greeted by, brother/sister, and daily goals. These stay on the device, and are also saved to your account when you are signed in.
+Account and profile (optional). You can sign in with email and password, with Google (Credential Manager) or with Apple. With Apple you can hide your email address; we then only get the forwarding address Apple creates for you. We store your email address, display name and an optional profile picture in Firebase Storage. In your profile you can also set a name to be greeted by, brother/sister, and daily goals. These stay on the device, and are also saved to your account when you are signed in.
 Cloud backup and sync (optional, needs sign-in). Your settings (including your saved location and city, and the amounts in the Zakat calculator), worship records (prayers logged, Quran reading progress, adhkar and tasbeeh counts) and custom adhkar can be backed up to Firebase Firestore and synced between your devices. Both can be turned off in Settings.
-Android system backup (optional). Android may back up the app's settings and local database to your Google account (Google Drive), following your phone's backup settings.
+Device backup (optional). Android may back up the app's settings and local database to your Google account (Google Drive), following your phone's backup settings. On iPhone and iPad the app's data can be part of your iCloud or computer backup.
 Tasbeeh leaderboard «فاستبقوا الخيرات», Race to good deeds (optional, off until you join). If you join the leaderboard, the app sends the following to our leaderboard server:
 •
 the nickname you choose (checked for offensive words);
@@ -28,6 +32,16 @@ your tasbeeh totals;
 •
 the country and city of your saved prayer location, so you can compare by city, country or worldwide.
 Signed-in users are identified by their Firebase account. Everyone else gets a random ID kept on the device. If you join as a guest and later sign in, your guest entry is merged into your account. You can leave the board at any time, which deletes your entry. Other users can report an offensive nickname.
+Wasl Circles «حلقة وصل» (optional, needs sign-in). In a circle you follow acts of worship together with family and friends. If you create or join a circle, the app sends to our circles server:
+•
+the nickname and the avatar you choose (a drawing from the app, not a photo);
+•
+for each day, which of the acts your circle follows you have done (for example the five prayers, morning and evening adhkar, Quran, fasting), your tasbeeh and dhikr counts, the pages you read in a shared khatma and the du'as you read in a du'a circle;
+•
+for a circle you create: its name, its description, its own adhkar and, in a du'a circle, the names of the deceased you enter;
+•
+your device's notification token, so that reminders from your circles reach you.
+The members of a circle see each other's nickname, avatar and what each one has done. A public circle can be found by other users by its name; a private one only with its invitation link or code. Names and texts are checked for offensive words, and members can report a circle or a member. You can leave a circle at any time. "Leave all circles" deletes your nickname and everything you shared.
 Usage data and crash reports (optional, on by default). To keep the app reliable we use:
 •
 Firebase Analytics: general app usage, such as app opens and opens of our announcements, together with device model, Android version and approximate country.
@@ -36,9 +50,11 @@ Firebase Crashlytics: crash reports with technical details of the device and the
 •
 An anonymous "last seen" heartbeat: sent with a random ID when the app opens, together with the device make and model, Android and app version, and the city and country you chose for prayer times. It is used only to count devices and see in which countries and cities the app is used.
 This data is not linked to your name or email, and the advertising ID is not used. You can turn all three off with Settings > About > Anonymous usage data.
-Suggestions and problem reports. When you suggest a mosque or place, the app sends its name, category, coordinates and phone number for review. When you report a problem or wrong prayer times, the app sends your message and the details needed to check it, such as the city, calculation settings, app version and device model. Both go through Firebase Cloud Functions.
+On iPhone and iPad Firebase Analytics and Crashlytics are not used. Only the anonymous "last seen" heartbeat is sent, at most every six hours when the app is opened: a random ID, the device model, the iOS and app version, and the city and country you chose for prayer times. It is not linked to your account. The same switch turns it off.
+Suggestions and problem reports. When you suggest a mosque or place, the app sends its name, category, coordinates and phone number for review. When you report a problem or wrong prayer times, the app sends your message and the details needed to check it, such as the city, calculation settings, app version and device model. Both go through Firebase Cloud Functions. You can read our answer in the app and reply to it. For that, your device's notification token and language are stored with the report, and your account ID if you are signed in.
 Book suggestions. When you suggest a book for the library, the app sends the title, the author, the PDF file you choose (stored in Firebase Storage) and, if you are signed in, your account ID and email address, so we can review it.
 Zakat calculator. Amounts you enter are saved on the device. They leave it only as part of your cloud backup, if you turned it on, and are never shared.
+Pictures, videos and fonts you add. A picture or video you choose as a background (Quran videos, widgets) and the fonts you import are only read from what you pick, and they stay on your device. The videos and pictures you make are saved or shared only when you choose to.
 Audio, radio and books. Quran recitations, adhkar audio, Quran Radio and the books library are streamed or downloaded from their publishers' servers. Like any website, those servers see your IP address. Downloaded files are kept in the app's private storage for offline use.
 3. Deleting your data
 Go to Settings > Account > Delete account. This immediately and permanently deletes:
@@ -49,8 +65,10 @@ your cloud backups and profile;
 •
 your Firebase account;
 •
-your Tasbeeh leaderboard entry.
-Without an account, remove your leaderboard entry by leaving the board in the Tasbeeh screen. To delete a book you suggested, contact us. Uninstalling the app removes all local data.
+your Tasbeeh leaderboard entry;
+•
+your part in Wasl Circles: you leave every circle, and your nickname and what you shared are deleted.
+Without an account, remove your leaderboard entry by leaving the board in the Tasbeeh screen. To delete a book you suggested or a report you sent, contact us. Uninstalling the app removes all local data.
 4. Permissions
 •
 Location: prayer times, Qibla, nearby mosques, while you use the app.
@@ -70,36 +88,41 @@ Local network, nearby Wi-Fi devices, Wi-Fi multicast (optional): find TVs and sp
 Foreground services: Quran and radio playback, the live prayer countdown and casting.
 •
 Google Play Billing: optional support payments.
+•
+On iPhone and iPad: location while you use the app; notifications, including time-sensitive alerts and alarms for the Adhan; and adding to your photos when you save a picture or video you made. In-app purchases are used for optional support payments.
 5. No ads, no ad tracking
 Wasl contains no ads and no advertising SDKs. The advertising ID permission is removed from the app. Local diagnostic logs older than 24 hours are deleted automatically.
 6. Casting and the local server
 While you cast the Adhan or Quran to a Chromecast or DLNA device, the app runs a small local web server on your phone that only serves the audio to that device on your home network. We do not collect your network details, Wi-Fi passwords or the devices on your network.
 7. Payments
-Support payments are handled entirely by Google Play. We never see or store card details.
+Support payments are handled entirely by Google Play or, on iPhone and iPad, by Apple. We never see or store card details.
 8. Services we use
 •
-Firebase Authentication and Google Identity / Credential Manager: sign-in.
+Firebase Authentication, Google Identity / Credential Manager and Sign in with Apple: sign-in.
 •
 Firebase Firestore and Storage: backup, sync, profile picture, suggested books.
 •
-Firebase Cloud Functions: nearby mosques, suggestions, problem reports.
+Firebase Cloud Functions: nearby mosques, suggestions, problem reports and our answers to them.
 •
-Firebase Cloud Messaging: announcements and update notices, which you can choose by topic in Settings.
+Firebase Cloud Messaging (on iPhone through Apple's push service): announcements and update notices, which you can choose by topic in Settings, reminders from your circles and answers to your reports.
+•
+Our leaderboard and circles server: the Tasbeeh leaderboard and Wasl Circles.
 •
 Firebase Analytics and Crashlytics: usage statistics and crash reports, which can be turned off.
 •
 Google Play services: location, Maps (map picker), Wear OS sync, Play Billing.
 •
+Apple: In-App Purchase, sync with Apple Watch.
+•
 Android Backup Service (Google Drive): optional system backup.
 •
-Content, map and prayer-time providers: audio, books, place names and some prayer-time methods, as described above.
+Content, map, weather and prayer-time providers: audio, books, place names, the weather and some prayer-time methods, as described above.
 9. Children
-Wasl is suitable for all ages. We do not knowingly collect personal data from children beyond what is described above. Accounts and the leaderboard are optional.
+Wasl is suitable for all ages. We do not knowingly collect personal data from children beyond what is described above. Accounts, the leaderboard and circles are optional.
 10. Changes
 We may update this policy when the app changes. The date at the top shows the latest version.
 11. Contact
-If you have questions regarding this Privacy Policy or data practices, please contact us at:
-Email: contact@ahmadaldarwish.com
+Questions about privacy: write to us at the contact email below.
 Terms of Use
 Last Updated: September 2026
 By downloading, installing, or using the Wasl application, these terms automatically apply to you. Please read them carefully before using the app.
